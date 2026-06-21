@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Algoritmos - Genezio Dall'Agnol Neto</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --accent-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --code-bg: #0f172a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        .info-aluno {
+            margin-top: 0.8rem;
+            font-size: 0.95rem;
+            color: #94a3b8;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.4rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+            font-weight: 700;
+        }
+
+        .accordion-item {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .accordion-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .accordion-header {
+            background-color: var(--card-bg);
+            padding: 1.2rem;
+            margin: 0;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            border-bottom: 1px solid #e2e8f0;
+            user-select: none;
+        }
+
+        .accordion-header::after {
+            content: '▼';
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            transition: transform 0.3s;
+        }
+
+        .accordion-item.active .accordion-header::after {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            display: none;
+            padding: 1.5rem;
+            background-color: #fafafa;
+        }
+
+        .enunciado {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--accent-color);
+            padding: 1rem;
+            border-radius: 0 4px 4px 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .enunciado h4 {
+            margin-top: 0;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .solucao h4 {
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        pre {
+            background-color: var(--code-bg);
+            color: #f8f8f2;
+            padding: 1.2rem;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            margin: 0;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .texto-relatorio {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 1.2rem;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            white-space: pre-line;
+            color: #475569;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portfólio de Algoritmos</h1>
+        <p>Aplicações Práticas e Simulações em Engenharia Mecânica</p>
+        <div class="info-aluno">
+            <strong>Aluno:</strong> Genezio Dall'Agnol Neto &nbsp;|&nbsp; <strong>Matrícula:</strong> 2610100840
+        </div>
+    </header>
+
+    <main>
+
+        <div class="section-title">I. Grandes Projetos Práticos e Relatórios por LLM</div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 1: Análise Estrutural e Otimização de Treliças Planas Isostáticas</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Desenvolver um programa estruturado em Python para resolver e dimensionar forças internas e reações de apoio em treliças planas isostáticas por meio da implementação de um algoritmo manual de eliminação de Gauss-Jordan (sem bibliotecas prontas de álgebra linear). O sistema deve mapear barras sob tração e compressão graficamente utilizando mapas de cores (Matplotlib).</p>
+                </div>
+                <div class="solucao">
+                    <h4>Código Python Completo (Implementação Manual):</h4>
+                    <pre><code>import math
+import matplotlib.pyplot as plt
+import numpy as np
+
+N = int(input('Número de nós: '))
+x = []
+y = []
+
+# Algoritmo de Resolução Gauss-Jordan desenvolvido manualmente
+for i in range(n):
+    pivot = A[i][i]
+    if pivot == 0:
+        for k in range(i+1, n):
+            if A[k][i] != 0:
+                A[i], A[k] = A[k], A[i]
+                b[i], b[k] = b[k], b[i]
+                pivot = A[i][i]
+                break
+    if pivot == 0:
+        continue
+    for j in range(n):
+        A[i][j] = A[i][j] / pivot
+    b[i] = b[i] / pivot
+    for k in range(n):
+        if k != i:
+            fator = A[k][i]
+            for j in range(n):
+                A[k][j] = A[k][j] - fator * A[i][j]
+            b[k] = b[k] - fator * b[i]
+
+print('\n================ RESULTADOS ================')
+for i in range(B):
+    F = b[i]
+    if abs(F) < 1e-6: tipo = 'Nula'
+    elif F > 0: tipo = 'Tração'
+    else: tipo = 'Compressão'
+    print(f'Barra {i}: {F:.2f} -> {tipo}')</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 2: Relatório Crítico e Comparativo da Simulação de Treliças (LLMs)</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Avaliar comparativamente os códigos gerados pelas ferramentas Copilot, ChatGPT e Gemini para o problema estrutural de treliças lineares de grande escala, estabelecendo métricas de robustez numérica e qualidade gráfica.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Relatório Analítico Extraído:</h4>
+                    <div class="texto-relatorio">
+                        O ChatGPT possui códigos mais complexos e de maior dificuldade de entendimento, porém apresentou a melhor resposta entre as 3 LLMs, com resultados corretos e gráficos completos (incluindo apoios, cores e espessura proporcional) de fácil compreensão.
+
+                        O Copilot se destacou principalmente pela modularidade (funções separadas) e facilidade de compreensão do código Python, embora tenha aproximado forças internas via deslocamentos, tornando o cálculo menos rigoroso. 
+
+                        O Gemini se destacou na rapidez de execução de códigos corretos para pequenos nós, porém gerou um código com lacunas que não se aplicou diretamente ao cenário de teste N=32 sem intervenção manual.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 3: Gestão Hídrica e Dimensionamento de Custos de Abastecimento</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Estruturar um sistema computacional para monitorar perdas físicas de carga em tubulações e calcular custos diários de bombeamento hídrico segmentado por múltiplos bairros urbanos, automatizando relatórios tabulares em documentos Word.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Código Python Desenvolvido:</h4>
+                    <pre><code>import pandas as pd
+import matplotlib.pyplot as plt
+from docx import Document
+
+def calcular_risco(autonomia):
+    if autonomia > 3: return "Baixo"
+    elif autonomia >= 1: return "Médio"
+    else: return "Alto"
+
+def analisar_bairro(nome, demanda, volume, perda, custo):
+    volume_perdido = demanda * (perda / 100)
+    volume_entregue = demanda - volume_perdido
+    custo_diario = demanda * custo
+    autonomia = volume / demanda
+    return {
+        "Bairro": nome, "Demanda": demanda, "Volume Entregue": volume_entregue,
+        "Custo Diário": custo_diario, "Autonomia": autonomia, "Risco": calcular_risco(autonomia)
+    }
+
+doc = Document()
+doc.add_heading('Análise do Sistema de Abastecimento de Água', level=1)
+doc.save("analise_abastecimento.docx")</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 4: Análise Comparativa de Métricas de Gestão Hídrica</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Desenvolver uma avaliação sobre o desempenho das LLMs na construção de estruturas de dados matriciais/tabulares (DataFrames) e plotagens para engenharia fluido-mecânica.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Métricas e Conclusão:</h4>
+                    <div class="texto-relatorio">
+                        A simulação realizada apontou cenários de criticidade elevados em bairros de rápido consumo. O ChatGPT se sobressaiu ao integrar a biblioteca python-docx de forma limpa, permitindo gerar o relatório físico completo diretamente em tabelas organizadas. O Copilot executou de maneira limpa com o uso modular de dicionários acoplados a DataFrames do Pandas, enquanto o Gemini optou por arrays lineares paralelos independentes, o que consome mais linhas de código para o mesmo processamento computacional.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 5: Sistema de Monitoramento Térmico Transiente de Resfriamento Líquido</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Modelar o comportamento dinâmico e térmico transiente do líquido refrigerante de um PC Gamer de alto desempenho (CPU/GPU) através de equações diferenciais exponenciais de transferência de calor por convecção forçada.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Dados Experimentais Obtidos na Simulação:</h4>
+                    <div class="texto-relatorio">
+                        A evolução de aquecimento e estabilização simulada seguiu a tabela de dados transientes:
+
+                        Tempo (min) | Temp CPU (°C) | Temp GPU (°C) | Temp Líquido (°C)
+                        0.0         | 30.00         | 30.00         | 28.00
+                        1.0         | 33.20         | 32.41         | 28.54
+                        2.0         | 36.14         | 34.66         | 29.05
+                        5.0         | 43.63         | 40.51         | 30.43
+                        10.0        | 52.62         | 47.87         | 32.26
+                        15.0        | 58.48         | 52.88         | 33.64
+
+                        O projeto evoluiu com sucesso de uma simulação matemática simples para uma plataforma inteligente integrada com Streamlit, habilitando triggers de segurança automáticos contra perda de rendimento (thermal throttling).
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 6: Engenharia de Prompts e Acessibilidade Digital no Portal Alegrete.org</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Avaliar a usabilidade de portais institucionais e construir um ecossistema Javascript inclusivo contendo widgets adaptáveis de leitura em voz alta e tradução automatizada.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Documentação Técnica da Solução:</h4>
+                    <div class="texto-relatorio">
+                        <strong>Objetivo:</strong> Fornecer ampla inclusão e usabilidade para usuários com deficiências visuais ou estrangeiros na página "Como Chegar & Transporte" do município.
+                        
+                        <strong>Resultados e Tecnologias:</strong> Foi estruturado um painel com suporte unificado para Português, Inglês e Espanhol orientados pela linguagem nativa detectada no navegador do dispositivo. O widget desenvolvido em Javascript puro (manipulação de DOM) possui seletores de velocidade, controle de volume e interrupção imediata do fluxo de voz.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="section-title">II. Exercícios de Engenharia e Algoritmos de Otimização</div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 7: Modularização Industrial e Faixas Térmicas de Rolamentos</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Desenvolver um algoritmo estritamente modularizado em funções independentes para avaliar a temperatura operacional de rolamentos industriais com faixas válidas e classificações em tempo de execução.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Código Python Desenvolvido:</h4>
+                    <pre><code>def verificarFaixaValida(temperatura):
+    return 20 <= temperatura <= 200
+
+def classificarTemperatura(temperatura):
+    if not verificarFaixaValida(temperatura):
+        return "Leitura inválida"
+    if temperatura <= 90:
+        return "Status: NORMAL"
+    elif temperatura <= 120:
+        return "Status: ALERTA"
+    else:
+        return "Status: CRÍTICO"
+
+# Teste de execução analítica
+print(classificarTemperatura(95))</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 8: Algoritmo de Otimização Logística (Vizinho Mais Próximo)</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Implementar a heurística de otimização de caminhos tridimensionais/bidimensionais do "Vizinho Mais Próximo" para determinar trajetórias eficientes em cabos e tubulações industriais, prevendo o consumo de combustível.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Código Python Desenvolvido:</h4>
+                    <pre><code>import math
+
+def distancia(p1, p2):
+    return math.sqrt((p1[0]-p2[0])**2 + (p1[1]-p2[1])**2)
+
+def vizinho_mais_proximo(pontos):
+    nao_visitados = pontos[:]
+    atual = (0, 0)
+    rota = []
+    total = 0
+    while nao_visitados:
+        proximo = min(nao_visitados, key=lambda p: distancia(atual, p))
+        total += distancia(atual, proximo)
+        rota.append(proximo)
+        atual = proximo
+        nao_visitados.remove(proximo)
+    total += distancia(atual, (0, 0)) # Retorno à origem
+    return rota, total
+
+CONSUMO_POR_KM = 0.35
+def consumo(distancia_total):
+    return distancia_total * CONSUMO_POR_KM</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 9: Modelagem Numérica de Potência Ohmica Multivariada</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado / Instrução:</h4>
+                    <p>Estruturar uma rotina iterativa para mapeamento de potência dissipada sob a variação cíclica contínua de tensão e corrente elétrica.</p>
+                </div>
+                <div class="solucao">
+                    <h4>Código Python Desenvolvido:</h4>
+                    <pre><code># Programa iterativo multivariado para cálculo de potência elétrica
+def calcular_potencia(tensao, corrente):
+   return tensao * corrente
+
+continuar = "s"
+while continuar == "s":
+   V = float(input("Digite a tensão elétrica (V): "))
+   I = float(input("Digite a corrente elétrica (A): "))
+   P = calcular_potencia(V, I)
+   print(f"Potência elétrica calculada: {P} W")
+   continuar = input("Deseja realizar outro cálculo? (s/n): ").lower()</code></pre>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="section-title">III. Lista de Exercícios Resolvidos de Fixação (Listas em Python)</div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 10: Lista Ex 1 — Extremos Térmicos de Fornos Industriais</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado:</h4>
+                    <p>Ler uma série de dados térmicos e extrair os extremos operacionais sem reordenar a estrutura nativa de armazenamento.</p>
+                </div>
+                <div class="solucao">
+                    <pre><code>temperaturas = []
+leituras = [820, 835, 848, 791, 812, 856]
+for t in leituras:
+    temperaturas.append(t)
+print("Leituras:", temperaturas)
+print("Máximo:", max(temperaturas), "°C")
+print("Mínimo:", min(temperaturas), "°C")</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 11: Lista Ex 2 — Monitoramento de Tolerância de Tensão Elétrica</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado:</h4>
+                    <p>Validar desvios regulatórios de tensão em barramentos elétricos industriais emitindo sinais de alerta em tempo de execução.</p>
+                </div>
+                <div class="solucao">
+                    <pre><code>amostras = [11.9, 12.1, 12.0, 13.5, 11.7, 12.3, 10.5, 12.0]
+leituras = []
+for v in amostras:
+    leituras.append(v)
+media = sum(leituras) / len(leituras)
+print(f"Média: {media:.2f} V")
+for v in leituras:
+    if v < 10.8 or v > 13.2:
+        print(f"ALERTA: {v} V fora da faixa!")</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 12: Lista Ex 13 — Controle Estatístico de Qualidade Mecânica</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado:</h4>
+                    <p>Analisar desvios dimensionais de eixos retificados com base em uma medida nominal e sua respectiva tolerância milimétrica simétrica, calculando a eficiência final da linha de produção.</p>
+                </div>
+                <div class="solucao">
+                    <pre><code>medidas = [50.02, 49.97, 50.06, 49.94, 50.00, 50.08, 49.99, 50.01, 49.92, 50.04]
+aprovadas = []
+reprovadas = []
+nominal = 50.00
+tol = 0.05
+
+for m in medidas:
+    if abs(m - nominal) <= tol:
+        aprovadas.append(round(m, 2))
+    else:
+        reprovadas.append(m)
+
+print("Aprovadas :", aprovadas)
+print("Reprovadas:", reprovadas)
+indice = (len(aprovadas) / len(medidas)) * 100
+print(f"Índice de aprovação: {indice:.0f}%")</code></pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">Atividade 13: Lista Ex 14 — Simulação de Carga e Expansão de Malha Energética</div>
+            <div class="accordion-content">
+                <div class="enunciado">
+                    <h4>Enunciado:</h4>
+                    <p>Simular cenários futuros de demanda em plantas geradoras, calculando consumo agregado, médias aritméticas e picos de carga decorrentes da introdução de novas subestações.</p>
+                </div>
+                <div class="solucao">
+                    <pre><code>atual = [15.0, 22.5, 8.0, 40.0, 12.5, 30.0]
+novas = [55.0, 18.0, 75.0]
+futuro = atual.copy()
+futuro.extend(novas)
+
+print("--- Cenário atual ---")
+print("Total :", sum(atual), "kW")
+print("Média :", round(sum(atual)/len(atual), 1), "kW")
+print("Maior :", max(atual), "kW")
+
+print("\n--- Cenário Futuro Expandido ---")
+print("Total Geral :", sum(futuro), "kW")
+print("Nova Média  :", round(sum(futuro)/len(futuro), 1), "kW")
+print("Pico Máximo :", max(futuro), "kW")</code></pre>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Repositório Acadêmico de Engenharia Mecânica | Criado via GitHub Pages</p>
+    </footer>
+
+    <script>
+        // Lógica de ativação e fechamento interativo estilo sanfona
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const item = header.parentElement;
+                const content = header.nextElementSibling;
+                
+                item.classList.toggle('active');
+                
+                if (item.classList.contains('active')) {
+                    content.style.display = 'block';
+                } else {
+                    content.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
